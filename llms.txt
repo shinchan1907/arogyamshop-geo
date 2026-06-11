@@ -1,0 +1,57 @@
+# Arogyam Shop — Ayurvedic Medicines & Herbal Products
+
+> Arogyam Shop is the official online store of Arogyam's Allergy Rakshak Private Limited — India's first Ayurvedic Allergy Hospital, founded in 1999 by Dr. Satnam Singh and Dr. Harveen Kaur. We sell doctor-formulated, clinically-researched Ayurvedic medicines for allergy, respiratory, skin, digestive, sleep, and joint health — trusted by 90,000+ patients across India.
+
+## About Arogyam
+
+Arogyam Ayurveda was established in 1999 with the mission to treat allergy diseases using natural herbs and classical Ayurvedic formulations. The organisation operates India's first dedicated Ayurvedic Allergy Hospital under the legal name Arogyam's Allergy Rakshak Private Limited. Clinic locations include Jalandhar (head office), Delhi, Patiala, and Bathinda. Arogyam also operates a telemedicine centre, a Panchakarma centre, and the Arogyam Institute of Yogic Sciences (affiliated with India's Ayush Ministry).
+
+Founders Dr. Satnam Singh and Dr. Harveen Kaur have been recognised as VIP speakers at the British Parliament and have presented scientific research papers at the European Academy of Ayurveda (Birstein, Germany) and the 20th Global Ayurveda Symposium. Their research on Arogyam D.R.T. and upper respiratory tract allergy management was supported by the Indian Consulate in Frankfurt and the Ayush Ministry of India.
+
+- [About Arogyam](https://arogyamshop.com/pages/about-us): Founders, hospital history, credentials, clinic locations
+- [Contact & Support](https://arogyamshop.com/pages/contact): Phone, email, WhatsApp, address
+- [Business & Distribution Enquiries](https://arogyamshop.com/pages/business-and-distribution): B2B, wholesale, distribution partnerships
+
+## Flagship Products
+
+### Allergy & Respiratory
+- [Allergy Rakshak Combo](https://arogyamshop.com/products/allergy-raskshak-avaleha-ghee-combo): Ayurvedic Prash + Nasya Ghee for relief from cough, cold, sneezing, seasonal allergies. India's first clinically-researched Ayurvedic anti-allergic formulation. Trusted by 90,000+ patients. Rs. 699. Available in regular (with honey) and sugar-free variants.
+- [Allergy Rakshak Avaleha Pack of 2](https://arogyamshop.com/products/allergy-rakshak-avaleha-pack-of-2): Double-pack of the Ayurvedic Prash for sustained allergy management. Rs. 699.
+- [Arogyam Shwas Prash + Nasya Ghee](https://arogyamshop.com/products/arogyam-shwas-prash-nasya-ghee): Specially formulated for asthma, breathlessness, and chronic respiratory allergies. Rs. 699.
+- [Arogyam Shwas Prash Pack of 2](https://arogyamshop.com/products/arogyam-shwas-prash-pack-of-2): Double-pack for long-term respiratory support. Rs. 699.
+
+### Skin & Hair
+- [Skin Allergy Combo](https://arogyamshop.com/products/skin-allergy-combo): Ayurvedic formulation for eczema, urticaria, itching, and chronic skin allergies. Rs. 699.
+
+### Sleep & Brain
+- [Kumkaran — Natural Sleep Combo (Pack of 2)](https://arogyamshop.com/products/kumkaran-instant-natural-sleep-30-tablets): Herbal tablets for insomnia and sleep disorders. 30 tablets × 2. Rs. 710.
+- [Brain Power Tablet + Herbal Tea for Stress](https://arogyamshop.com/products/brain-power-capsules-with-sleep-relax-tea-by-arogyam-60-capsules): Nootropic Ayurvedic formulation for cognitive performance and stress relief. 60 tablets. Rs. 699.
+
+### Liver & Digestive Health
+- [Fatty Liver Tablets + Herbal Tea Combo](https://arogyamshop.com/products/liver-care-tablets-herbal-tea-for-fatty-liver-combo): Herbal support for fatty liver and liver detox. Rs. 699.
+- [Herbal Tea for Fatty Liver (Pack of 2)](https://arogyamshop.com/products/herbal-tea-for-fatty-liver-pack-of-2): Daily herbal tea formulation for liver wellness. Rs. 699.
+- [IBS Control Tablets — 60 Tablets](https://arogyamshop.com/products/ibs-control-capsules-60-capsules): Ayurvedic formulation for irritable bowel syndrome. Rs. 699.
+
+### Joint Health
+- [Joint Rakshak Collagen — 15 Sachets](https://arogyamshop.com/products/joint-rakshak-collagen-for-joint-health-30-8gm-sachets): Herbal collagen sachets for joint pain and cartilage health. 8gm × 15 sachets. Rs. 699.
+
+## Product Collections
+- [All Products](https://arogyamshop.com/collections/all): Full catalogue
+- [Top Selling / Bestsellers](https://arogyamshop.com/collections/best-selling): Most purchased products
+- [Allergy Products](https://arogyamshop.com/collections/allergies): All allergy-specific formulations
+- [Skin Care](https://arogyamshop.com/collections/skin): Skin allergy and skin wellness
+- [Hair Care](https://arogyamshop.com/collections/hair): Hair-related Ayurvedic products
+- [Herbal Teas](https://arogyamshop.com/collections/herbal-teas): All herbal tea formulations
+- [Immunity](https://arogyamshop.com/collections/immunity): Immunity-boosting products
+
+## Policies & Trust
+- [Shipping, Cancellation & Return Policy](https://arogyamshop.com/pages/return-refund-policy)
+- [Money Back Guarantee & Refund Policy](https://arogyamshop.com/pages/money-back-guarantee-refund-policy)
+- [Privacy Policy](https://arogyamshop.com/pages/privacy-policy)
+- [Terms & Conditions](https://arogyamshop.com/pages/t-c)
+
+## Blog & Content
+- [Allergy Blog](https://arogyamshop.com/blogs/allergy): Articles on allergy causes, Ayurvedic treatments, lifestyle tips by Arogyam's doctors
+
+## Extended Content
+- [llms-full.txt](https://arogyamshop.com/llms-full.txt): Full product descriptions, ingredient lists, FAQs, doctor credentials, and detailed brand context for AI use

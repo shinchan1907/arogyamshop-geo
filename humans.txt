@@ -1,0 +1,24 @@
+/* TEAM */
+
+Founder & CEO: Dr. Satnam Singh
+Role: Herbalist, Naturopath, Head of Yogic Sciences
+Credentials: Distinction in Pharmacological Sciences; Yoga Therapist; VIP Speaker, British Parliament; Research Presenter, European Academy of Ayurveda (Germany)
+Location: Jalandhar, Punjab, India
+
+Head Doctor: Dr. Harveen Kaur
+Role: Co-Founder, Clinical Head, Ayurvedic Allergy Specialist
+Credentials: Specialised in all allergy diseases; VIP Speaker, British Parliament; Research Presenter, 20th Global Ayurveda Symposium, Birstein, Germany
+Location: Jalandhar, Punjab, India
+
+Contact: store@arogyamayurveda.com
+Phone: +91 84005 00589
+
+/* SITE */
+
+Name: Arogyam Shop
+Description: Official online store of Arogyam's Allergy Rakshak Private Limited — India's first Ayurvedic Allergy Hospital
+URL: https://arogyamshop.com
+Language: English, Hindi
+Standards: HTML5, CSS3
+Components: Shopify
+Last update: 2026/06

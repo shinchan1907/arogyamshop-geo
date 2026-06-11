@@ -1,0 +1,133 @@
+# robots.txt — arogyamshop.com
+# Arogyam's Allergy Rakshak Private Limited
+# Last updated: June 2026
+# ─────────────────────────────────────────────────────────────
+
+# ── Standard Search Crawlers ──────────────────────────────────
+User-agent: Googlebot
+Allow: /
+Disallow: /cart
+Disallow: /checkout
+Disallow: /orders
+Disallow: /account
+Disallow: /admin
+Disallow: /search?*sort=
+Disallow: /search?*page=
+
+User-agent: Bingbot
+Allow: /
+Disallow: /cart
+Disallow: /checkout
+Disallow: /orders
+Disallow: /account
+Disallow: /admin
+
+# ── AI Citation Crawlers (ALLOW — these drive GEO citations) ──
+# OpenAI / ChatGPT
+User-agent: GPTBot
+Allow: /
+Allow: /products/
+Allow: /collections/
+Allow: /blogs/
+Allow: /pages/about-us
+Allow: /pages/about
+Allow: /pages/contact
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /cart
+Disallow: /checkout
+Disallow: /orders
+Disallow: /account
+Disallow: /admin
+
+# Anthropic / Claude
+User-agent: ClaudeBot
+Allow: /
+Allow: /products/
+Allow: /collections/
+Allow: /blogs/
+Allow: /pages/about-us
+Allow: /pages/about
+Allow: /pages/contact
+Allow: /llms.txt
+Allow: /llms-full.txt
+Disallow: /cart
+Disallow: /checkout
+Disallow: /orders
+Disallow: /account
+Disallow: /admin
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+Allow: /products/
+Allow: /collections/
+Allow: /blogs/
+Allow: /pages/about-us
+Allow: /pages/about
+Disallow: /cart
+Disallow: /checkout
+Disallow: /orders
+Disallow: /account
+Disallow: /admin
+
+# Google Gemini / AI Mode
+User-agent: Google-Extended
+Allow: /
+Allow: /products/
+Allow: /collections/
+Allow: /blogs/
+Allow: /pages/about-us
+Disallow: /cart
+Disallow: /checkout
+Disallow: /orders
+Disallow: /account
+Disallow: /admin
+
+# Meta AI
+User-agent: FacebookBot
+Allow: /
+Allow: /products/
+Allow: /collections/
+Disallow: /cart
+Disallow: /checkout
+Disallow: /account
+Disallow: /admin
+
+# Apple / Siri
+User-agent: Applebot
+Allow: /
+Allow: /products/
+Allow: /collections/
+Allow: /pages/
+Disallow: /cart
+Disallow: /checkout
+Disallow: /account
+Disallow: /admin
+
+# Common Crawl (feeds many LLM training datasets)
+User-agent: CCBot
+Allow: /
+Allow: /products/
+Allow: /collections/
+Allow: /blogs/
+Allow: /pages/about-us
+Disallow: /cart
+Disallow: /checkout
+Disallow: /account
+Disallow: /admin
+
+# ── Do NOT allow AI to train on private/operational pages ──
+User-agent: *
+Allow: /
+Disallow: /cart
+Disallow: /checkout
+Disallow: /orders
+Disallow: /account
+Disallow: /admin
+Disallow: /search?*sort=
+Disallow: /search?*page=
+Disallow: /*.json$
+
+# ── Sitemaps ──────────────────────────────────────────────────
+Sitemap: https://arogyamshop.com/sitemap.xml
